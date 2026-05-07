@@ -4,6 +4,11 @@
 Metacognitive Agent
 A self-aware AI agent that evaluates its own confidence before answering — routing queries to the right strategy rather than always attempting a direct answer.
 Architecture
+
+<img width="950" height="765" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/b2defd94-f6ca-4a61-b7fa-76af51c4c422" />
+
+
+
 ```
 Query → Classifier → [answer | retrieve | defer | reject]
 ```
